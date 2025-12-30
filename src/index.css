@@ -10,6 +10,12 @@
   src: url('./src/assets/fonts/NotoSans-VariableFont_wdth,wght.ttf');
 }
 
+@theme {
+  --color-primary: #171738;
+  --color-secondary: #2E1760;
+  --color-back: #DFF3E4;
+}
+
 * {
   font-family: 'Noto Sans', sans-serif;
 }
