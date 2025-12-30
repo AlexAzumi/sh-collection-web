@@ -32,12 +32,15 @@ const testCollections: Collection[] = [
 
 const HomeView: FC = () => {
   return (
-    <AnimatedView key='home-view' className='container mx-auto'>
+    <AnimatedView key='home-view' className='container mx-auto flex flex-col'>
       <Title title='Collections' />
-      <div className='grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3'>
-        {testCollections.map((collection) => (
-          <CollectionCard key={collection.id} {...collection} />
-        ))}
+      <div className='grid min-h-0 grid-cols-1 gap-4 overflow-y-auto pb-4 md:grid-cols-2 lg:grid-cols-3'>
+        {Array(10)
+          .fill(testCollections)
+          .flat()
+          .map((collection) => (
+            <CollectionCard key={collection.id} {...collection} />
+          ))}
       </div>
     </AnimatedView>
   )

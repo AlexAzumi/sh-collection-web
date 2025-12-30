@@ -26,7 +26,7 @@ const App: FC = () => {
     <>
       <Header />
       <Breadcrumbs />
-      <div className='flex flex-1 bg-neutral-100 p-4'>
+      <div className='flex min-h-0 flex-1 bg-neutral-100'>
         <Suspense>
           <AnimatePresence mode='wait'>
             <RouterProvider router={router} />
