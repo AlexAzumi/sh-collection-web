@@ -6,7 +6,7 @@ type TitleProps = {
 
 const Title: FC<TitleProps> = ({ title }) => {
   return (
-    <div className='px-4 py-4 text-2xl font-bold'>
+    <div className='pt-6 pb-4 text-3xl font-black'>
       <h1>{title}</h1>
     </div>
   )
