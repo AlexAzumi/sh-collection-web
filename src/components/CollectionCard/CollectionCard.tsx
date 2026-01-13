@@ -23,10 +23,10 @@ const CollectionCard: FC<CollectionCardProps> = ({
           alt={name}
           className='mr-2 aspect-square w-[30%] rounded-lg object-cover'
         />
-        <div className='flex flex-col'>
+        <div className='flex flex-1 flex-col'>
           <h2 className='text-primary text-xl font-extrabold'>{name}</h2>
           <p className='text-sm text-gray-500'>{description}</p>
-          <p className='text-md mt-auto text-gray-500'>
+          <p className='text-md mt-auto ml-auto text-gray-500'>
             <b>{itemsCount}</b> items
           </p>
         </div>
